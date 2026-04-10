@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Destinos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header" role="banner">
+    <div class="logo">
+        <h1>Turismo</h1>
+    </div>
+    <nav class="nav" aria-label="Navegación principal">
+        <ul class="menu">
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="Destinos.html" aria-current="page">Destinos</a></li>
+            <li><a href="agencias.html">Agencias</a></li>
+            <li><a href="precios.html">Precios</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <video autoplay loop muted playsinline class="video-montania">
+        <source src="video/destinos.mp4" type="video/mp4">
+    </video>
+    <div class="overlay">
+        <h1>Destinos turísticos</h1>
+        <p>Elegí tu próxima aventura</p>
+    </div>
+</section>
+
+<section class="contenedor-filtros">
+    <input type="radio" name="categoria" id="todos" checked>
+    <input type="radio" name="categoria" id="cultural">
+    <input type="radio" name="categoria" id="naturaleza">
+    <input type="radio" name="categoria" id="playa">
+
+    <div class="botones">
+        <label for="todos">Todos</label>
+        <label for="cultural">Cultural</label>
+        <label for="naturaleza">Naturaleza</label>
+        <label for="playa">Costas</label>
+    </div>
+
+    <div class="galeria">
+        <div class="item cultural">
+            <p>Jujuy</p>
+        </div>
+        <div class="item naturaleza">
+            <p>Sur Argentino</p>
+        </div>
+        <div class="item playa">
+            <p>Costas Argentinas</p>
+        </div>
+        <div class="item cultural">
+            <p>Salta</p>
+        </div>
+        <div class="item naturaleza">
+            <p>Bariloche</p>
+        </div>
+        <div class="item playa">
+            <p>Mar del Plata</p>
+        </div>
+    </div>
+</section>
+
+<section class="destinos">
+    <h2>Más destinos</h2>
+    <div class="contenedor">
+
+        <div class="card">
+            <div class="card-img">
+                <img src="img/jujuy.jpg" class="img active">
+                <img src="img/jujuy2.jpg" class="img">
+                <img src="img/jujuy3.jpg" class="img">
+                <img src="img/jujuy4.jpg" class="img">
+            </div>
+            <h3>Jujuy</h3>
+        </div>
+
+        <div class="card">
+            <div class="card-img">
+                <img src="img/salta.jpg" class="img active">
+                <img src="img/salta2.jpg" class="img">
+                <img src="img/salta3.jpg" class="img">
+                <img src="img/salta4.jpg" class="img">
+            </div>
+            <h3>Salta</h3>
+        </div>
+
+        <div class="card">
+            <div class="card-img">
+                <img src="img/sur.jpg" class="img active">
+                <img src="img/sur2.jpg" class="img">
+                <img src="img/sur3.jpg" class="img">
+                <img src="img/sur4.jpg" class="img">
+            </div>
+            <h3>Sur Argentino</h3>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-contenido">
+        <div class="seccion">
+            <h3>Suscribite</h3>
+            <form>
+                <input type="email" placeholder="Tu Email" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+        <div class="seccion">
+            <h3>Enlaces Rápidos</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+        <div class="seccion">
+            <h3>Ubicacion</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.5108038706435!2d-65.2929982!3d-24.188883499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x941b0f5bca584281%3A0xb1d519d50cac526d!2sFacultad%20de%20Ingenier%C3%ADa%20-%20Universidad%20Nacional%20de%20Jujuy!5e0!3m2!1ses-419!2sar!4v1775629738586!5m2!1ses-419!2sar" loading="lazy"></iframe>
+        </div>
+    </div>
+    <p>&copy; 2024 Turismo. Todos los derechos reservados.</p>
+</footer>
+</body>
+</html>

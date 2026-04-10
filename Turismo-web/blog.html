@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog - Turismo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header" role="banner">
+        <div class="logo">
+            <h1>Turismo</h1>
+        </div>
+        <nav class="nav" aria-label="Navegación principal">
+            <ul class="menu">
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Destinos.html">Destinos</a></li>
+                <li><a href="agencias.html">Agencias</a></li>
+                <li><a href="precios.html">Precios</a></li>
+                <li><a href="blog.html" aria-current="page">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <video autoplay loop muted playsinline class="video-montania">
+            <source src="video/montania1.mp4" type="video/mp4">
+        </video>
+        <div class="overlay">
+            <h1>Nuestro Blog</h1>
+            <p>Consejos, historias y experiencias de viaje</p>
+        </div>
+    </section>
+
+    <section class="blog-titulo">
+        <h2>Últimas publicaciones</h2>
+        <p>Descubre historias inspiradoras de nuestros viajeros</p>
+        
+        <div class="tags">
+            <input type="radio" name="blog-filter" id="todos-articulos" class="tag-filtro" checked>
+            <label for="todos-articulos" class="tag" role="button" aria-pressed="true">Todos</label>
+            
+            <input type="radio" name="blog-filter" id="tag-naturaleza" class="tag-filtro">
+            <label for="tag-naturaleza" class="tag" role="button">Naturaleza</label>
+            
+            <input type="radio" name="blog-filter" id="tag-consejos" class="tag-filtro">
+            <label for="tag-consejos" class="tag" role="button">Consejos</label>
+            
+            <input type="radio" name="blog-filter" id="tag-fotografia" class="tag-filtro">
+            <label for="tag-fotografia" class="tag" role="button">Fotografía</label>
+        </div>
+    </section>
+
+    <section class="articulos">
+        <article class="articulo" data-tag="naturaleza" tabindex="0">
+            <img src="img/jujuy.jpg" alt="Los mejores miradores de Jujuy" class="articulo-imagen">
+            <div class="articulo-contenido">
+                <div class="articulo-fecha">5 de abril de 2026</div>
+                <h3>Los mejores miradores de Jujuy</h3>
+                <p>Explora los lugares más hermosos para disfrutar de vistas espectaculares en la provincia de Jujuy. Te mostramos los miradores imprescindibles para fotos increíbles.</p>
+                <a href="#" class="articulo-enlace">Leer más →</a>
+            </div>
+        </article>
+
+        <article class="articulo" data-tag="consejos" tabindex="0">
+            <img src="img/montaña con bosques.jpg" alt="Consejos para viajar a la montaña" class="articulo-imagen">
+            <div class="articulo-contenido">
+                <div class="articulo-fecha">28 de marzo de 2026</div>
+                <h3>Consejos para viajar a la montaña</h3>
+                <p>Guía práctica sobre qué empacar, cuándo viajar y cómo prepararse para una aventura en las montañas argentinas. Todo lo que necesitas saber.</p>
+                <a href="#" class="articulo-enlace">Leer más →</a>
+            </div>
+        </article>
+
+        <article class="articulo" data-tag="naturaleza" tabindex="0">
+            <img src="img/sur.jpg" alt="Ruta de 7 días por el sur argentino" class="articulo-imagen">
+            <div class="articulo-contenido">
+                <div class="articulo-fecha">15 de marzo de 2026</div>
+                <h3>Ruta de 7 días por el sur argentino</h3>
+                <p>Itinerario completo para descubrir lo mejor del sur de Argentina. Incluye paradas imprescindibles, tiempos de viaje y lugares secretos que no te puedes perder.</p>
+                <a href="#" class="articulo-enlace">Leer más →</a>
+            </div>
+        </article>
+
+        <article class="articulo" data-tag="fotografia" tabindex="0">
+            <img src="img/pexels-kseniya-budko-58499146-9219475.jpg" alt="Captura los mejores momentos en tus viajes" class="articulo-imagen">
+            <div class="articulo-contenido">
+                <div class="articulo-fecha">1 de marzo de 2026</div>
+                <h3>Captura los mejores momentos en tus viajes</h3>
+                <p>Tips de fotografía para obtener las mejores fotos en tus aventuras. Desde configuración de cámara hasta composición, todo lo que un viajero necesita saber.</p>
+                <a href="#" class="articulo-enlace">Leer más →</a>
+            </div>
+        </article>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="seccion">
+                <h3>Suscribite</h3>
+                <form>
+                    <input type="email" placeholder="Tu Email" required aria-label="Email">
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+
+            <div class="seccion">
+                <h3>Enlaces Rápidos</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+
+            <div class="seccion">
+                <h3>Ubicación</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.5108038706435!2d-65.2929982!3d-24.188883499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x941b0f5bca584281%3A0xb1d519d50cac526d!2sFacultad%20de%20Ingenier%C3%ADa%20-%20Universidad%20Nacional%20de%20Jujuy!5e0!3m2!1ses-419!2sar!4v1775629738586!5m2!1ses-419!2sar" loading="lazy"></iframe>
+            </div>
+        </div>
+        <p>&copy; 2024 Turismo. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

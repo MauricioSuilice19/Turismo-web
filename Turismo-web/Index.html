@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Turismo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class = "header" role="banner">
+        <div class = "logo">
+            <h1>Turismo</h1>
+        </div>
+        <nav class="nav" aria-label="Navegación principal">
+            <ul class ="menu">
+                <li><a href="Index.html" aria-current="page">Inicio</a></li>
+                <li><a href="Destinos.html" aria-label="Ver destinos turísticos">Destinos</a></li>
+                <li><a href="agencias.html" aria-label="Conocer nuestras agencias">Agencias</a></li>
+                <li><a href="precios.html" aria-label="Ver tabla de precios">Precios</a></li>
+                <li><a href="blog.html" aria-label="Leer nuestro blog">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <video autoplay loop muted playsinline class="video-montania">
+            <source src="video/montania1.mp4" type="video/mp4">
+        </video>
+        <div class="overlay">
+            <h1>Explora el mundo</h1>
+            <p>Descubri los mejores destinos turísticos del mundo con nosotros.</p>
+        </div>
+    </section>
+    <section class="contenedor-filtros">
+
+        <input type="radio" name="categoria" id="todos" checked>
+        <input type="radio" name="categoria" id="cultural">
+        <input type="radio" name="categoria" id="naturaleza">
+        <input type="radio" name="categoria" id="playa">
+
+        <div class="botones">
+            <label for="todos">Todos</label>
+            <label for="cultural">Cultural</label>
+            <label for="naturaleza">Naturaleza</label>
+            <label for="playa">Costas</label>
+        </div>
+        <div class="galeria">
+            <div class="item cultural">
+                <p>Jujuy</p>
+            </div>
+            <div class="item naturaleza">
+                <p>Sur Argentino</p>
+            </div>
+            <div class="item playa">
+                <p>Costas Argentinas</p>
+            </div>
+        </div>
+    </section>
+    <section class="destinos">
+        <h2>Destinos destacados</h2>
+        <div class="contenedor">
+            <div class="card">
+                <img src="img/pexels-chriszwettler-9880773.jpg" alt="Destino Montañas preciosas">
+                <h3>Montañas preciosas</h3>
+            </div>
+            <div class="card">
+                <img src="img/pexels-kseniya-budko-58499146-9219475.jpg" alt="Destino Paisaje de atardecer">
+                <h3>Paisaje de atardecer</h3>
+            </div>
+            <div class="card">
+                <img src="img/montaña con nubes.jpg" alt="Destino Montaña con nubes">
+                <h3>Montaña con nubes</h3>
+            </div>
+            <div class="card">
+                <img src="img/montaña con casas .jpg" alt="Destino Montaña con casas">
+                <h3>Montaña con casas</h3>
+            </div>
+            <div class="card">
+                <img src="img/montaña con bosques.jpg" alt="Destino Montaña con bosques">
+                <h3>Montaña con bosques</h3>
+            </div>
+        </div>
+    </section>
+    <section class="carrusel">
+        <input type="radio" name="slider" id="slide1" checked>
+        <input type="radio" name="slider" id="slide2">
+        <input type="radio" name="slider" id="slide3">
+        <div class="slides">
+            <div class="slide">
+                <p>"Hermosos Paisajes!"</p>
+            </div>
+            <div class="slide">
+                <p>"Excelente servicio!"</p>
+            </div>
+            <div class="slide">
+                <p>"Una experiencia inolvidable!"</p>
+            </div>
+        </div>
+        <div class="navegacion">
+            <label for="slide1"></label>
+            <label for="slide2"></label>
+            <label for="slide3"></label>   
+        </div>
+    </section>
+    <section class="contador">
+        <h2 class="numero">500+</h2>
+        <p>Visitantes Felices!</p>
+    </section>
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="seccion">
+                <h3>Suscribite</h3>
+                <form>
+                    <input type="email" placeholder="Tu Email" required aria-label="Email">
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+
+            <div class="seccion">
+                <h3>Enlaces Rápidos</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+
+            <div class="seccion">
+                <h3>Ubicacion</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3639.5108038706435!2d-65.2929982!3d-24.188883499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x941b0f5bca584281%3A0xb1d519d50cac526d!2sFacultad%20de%20Ingenier%C3%ADa%20-%20Universidad%20Nacional%20de%20Jujuy!5e0!3m2!1ses-419!2sar!4v1775629738586!5m2!1ses-419!2sar"loading="lazy">
+                </iframe>
+            </div>
+        </div>
+        <p>&copy; 2024 Turismo. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
